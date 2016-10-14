@@ -1,0 +1,3 @@
+This week our group focused on finalizing the problem statement. We've also been in contact with our client, Luther, who has agreed with what we've outlined in our problem statement. I'd also like to mention that everyone in my group has been stellar when communicating!
+
+I also setup the GitHub repo and added everyone that needs to be added to it. I've also gone ahead and created a template in LaTeX for future documents. I also created the LaTeX document for our problem statement have pushed all the documents to GitHub.
