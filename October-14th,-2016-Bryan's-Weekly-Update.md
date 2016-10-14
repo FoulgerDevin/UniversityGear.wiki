@@ -1,1 +1,3 @@
-Placeholder
+Last week we as a group met with the client and discuss about the problems and just introducing each other in general. We worked on the problem statement together as a team since last week on a google doc.I feel that Ebay is really fast in communicating with us. They are very responsive to our emails and get back to us in only a few hours, which is amazing. I heard that some groups have trouble getting in contact with their clients so I guess we're really lucky. 
+
+So we signed the problem statement and Luther, our client, signed it too. Since it is still early in the project we have not encountered any issues yet. As soon as we can get the documentations for the API, we can probably start working on the application.
