@@ -1,1 +1,3 @@
-Placeholder
+We were able to meet with our client Luther and the rest of the mentors from eBay who we will be working with. We were able to collaborate to finalize our problem statement that outlined the purpose of the project.
+
+We are working to finalize a meeting time with our TA, which is not easy since 2 of our team members work while attending school. Don't see this as being anything more than a minor hiccup.  
