@@ -1,15 +1,15 @@
-[Week 3]()
+[Week 3](https://github.com/FoulgerDevin/EbayCollegeMerchandise/wiki/Week-3-Updates)
 
-[Week 4]()
+[Week 4](https://github.com/FoulgerDevin/EbayCollegeMerchandise/wiki/Week-3-Updates)
 
-[Week 5]()
+[Week 5](https://github.com/FoulgerDevin/EbayCollegeMerchandise/wiki/Week-3-Updates)
 
-[Week 6]()
+[Week 6](https://github.com/FoulgerDevin/EbayCollegeMerchandise/wiki/Week-3-Updates)
 
-[Week 7]()
+[Week 7](https://github.com/FoulgerDevin/EbayCollegeMerchandise/wiki/Week-3-Updates)
 
-[Week 8]()
+[Week 8](https://github.com/FoulgerDevin/EbayCollegeMerchandise/wiki/Week-3-Updates)
 
-[Week 9]()
+[Week 9](https://github.com/FoulgerDevin/EbayCollegeMerchandise/wiki/Week-3-Updates)
 
-[Week 10]()
+[Week 10](https://github.com/FoulgerDevin/EbayCollegeMerchandise/wiki/Week-3-Updates)
