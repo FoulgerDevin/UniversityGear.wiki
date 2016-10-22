@@ -1,1 +1,1 @@
-None yet
+[Hector's update](https://github.com/FoulgerDevin/EbayCollegeMerchandise/wiki/Hector's-Weekly-Update)
