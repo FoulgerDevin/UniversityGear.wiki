@@ -1,0 +1,1 @@
+This week we met with our TA and we talked about how the weekly meetings with the TA is gonna be and several more housekeeping things. Furthermore, we are informed that the API and design document will be available to us soon, therefore we are going to be able to move forward in a much faster pace in the next few weeks. We also arranged a meeting with the client in Portland soon.
