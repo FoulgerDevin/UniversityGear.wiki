@@ -1,0 +1,1 @@
+This week we started the first draft of our Requirements document. We started to review the potential APIs that we will be testing on eBay's developers website. They also provided wireframes for the potential layout of the application. 
