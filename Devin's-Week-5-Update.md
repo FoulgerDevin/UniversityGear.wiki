@@ -1,0 +1,3 @@
+This week, we worked on the draft for our requirements document. We also talked to Luther and the crew about which APIs we might use. They also gave us a prototype of what the application might look like. This really helped us define what the user interface could look like in our requirements document.
+
+I also met with Vee this week for our weekly meeting. We talked a little bit about what is required for the requirements document.
