@@ -1,0 +1,1 @@
+We made a requirement document and we decided to go on november 4th to Ebay's office. The documents that Ebay wanted to give us got delayed, so our design document might undergo some change once we get the document. 
