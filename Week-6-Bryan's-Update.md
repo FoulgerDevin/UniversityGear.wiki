@@ -1,0 +1,1 @@
+We went to meet with our client, Ebay, and we have a lengthy discussion about our requirement documents. We are also working on finalizing our requirement document using the information that Ebay has given us. Furthermore, we were given several pointers on how the project implementation could be done.
