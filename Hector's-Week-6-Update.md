@@ -1,0 +1,3 @@
+This week starting with continuing working on the Requirements Document. We worked on the document throughout the week and culminated with a visit to eBay's offices in Portland. In this meeting we were able to review the requirements document and make any changes suggested by our client. The biggest changes were hashing out the functional requirements that the application will contain along with a few performance requirements.
+
+We were also able to get our document signed while we were there.
