@@ -1,0 +1,2 @@
+We are making our technology review for our project. We divide the task into 3 subsection and I'm in charge of writing the Search tasks. 
+So the Search task can be divided into several subsection. I think that it could be divided into machine learning, saving the searches, correcting the search and how to search although the machine learning part might be a stretch goal that we implement in the app in the future. 
