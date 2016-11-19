@@ -1,0 +1,3 @@
+Completed my portion of the Tech document early this week (Monday 11/14). My sections focused on UI and included the home page, presenting multiple search results in a list view, and displaying a useful message to the user when there are no results for their criteria.
+
+This week we also got started on the Design Document. We did a quick mock draft of the different pages that will be on our application. The major work that still needs to take place is to design "How" we will be implementing these pages, and how they will interact with the different components of the system.
