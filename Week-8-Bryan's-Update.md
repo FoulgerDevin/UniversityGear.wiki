@@ -1,0 +1,1 @@
+Not much happens this week after we finish our tech review. Having said that, we have our template for the design documents as well as a paper prototype for the UI of our app
