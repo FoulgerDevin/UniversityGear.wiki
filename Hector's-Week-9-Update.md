@@ -1,0 +1,3 @@
+I would have to say that small progress was made this week on our project, more specifically our design document. The holiday week definitely played a factor into the minimal progress.
+
+The overall plan for our review doc is to get it finalized by Wednesday of Week 10 so that we can give our client enough time to review it and sign it. This should allow them to request any last minute changes that they may want.
