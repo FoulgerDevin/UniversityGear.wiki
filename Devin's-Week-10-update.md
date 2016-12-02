@@ -1,0 +1,3 @@
+This week, we have completed our design document! I think that it will definitely help when we begin development. However, I will admit that I think the format we use (IEEETran 1016-2009) could use some better explaining. Or we could just use a different format. I think that is where most of our problems stemmed from when we were writing our document. In the end, we were able to complete the document. 
+
+The last thing that we need to complete is our fall progress report. After that, we will be clear for development, which we will be starting next term.
