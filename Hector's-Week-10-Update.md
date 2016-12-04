@@ -1,0 +1,1 @@
+This week we completed the Design Document. Devin really took charge of this document and guided the rest of the team, as we struggled with understanding the IEEE Std 1016-2009 standard guidelines. We also set a date and time to complete our progress report presentation for Sunday December 4th.
