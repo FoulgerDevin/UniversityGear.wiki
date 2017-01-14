@@ -16,7 +16,7 @@
 [Week 10](https://github.com/FoulgerDevin/EbayCollegeMerchandise/wiki/Week-10-Updates)
 
 ### Capstone 2
-[Week 1]()
+[Week 1](https://github.com/FoulgerDevin/UniversityGear/wiki/Week-1-Updates-Term-2)
 
 [Week 2]()
 
