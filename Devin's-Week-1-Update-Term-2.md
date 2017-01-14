@@ -1,0 +1,3 @@
+This week our group met up to discuss how and when we are going to start. We also determined that we would meet at least once a week to program with each other just to keep up on what everyone is doing. So far we have uploaded our blank android project to GitHub, so that we may begin development. 
+
+Next week, we won't be meeting with our TA, but we will have a basic search functionality down so we can begin displaying results. It is basically the stepping stone of our project. After we get a primitive search down, we can then begin working out the purchasing and saving system. 
