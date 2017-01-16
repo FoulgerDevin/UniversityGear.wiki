@@ -1,0 +1,1 @@
+The team reconvened from the long break to discuss how we want to move forward with the project. Our plan is to meet on a weekly basis so that we can work on the project together to take advantage of each of our different areas of knowledge. We got an empty Android project on our repo which will serve as our starting point to start development.
