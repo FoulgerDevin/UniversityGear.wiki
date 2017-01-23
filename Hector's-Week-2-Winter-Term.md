@@ -1,0 +1,1 @@
+Not much as developed during this week. I did some research on the best way to implement 2 of my technologies, the home page, and the listview page. The listview page is dependent on the search functionality being in place to return results for us to present. 
