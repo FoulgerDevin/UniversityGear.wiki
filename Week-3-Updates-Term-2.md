@@ -1,1 +1,1 @@
-[Devin's Update]()
+[Devin's Update](https://github.com/FoulgerDevin/UniversityGear/wiki/Devin's-Week-3-Term-2-Update)
