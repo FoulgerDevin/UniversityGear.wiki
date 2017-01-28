@@ -1,0 +1,3 @@
+This week, the group got together and worked on the search activity. Bryan was really the team carry this week since his stuff was kind of a blocker. However, I have started working on the item class which will retain all the information regarding a specific item. With these two classes, we should be able to accomplish a lot, like creating most of the UI. 
+
+Next week, I will finalize the Item class and finish the single item view and create the purchase class. 
