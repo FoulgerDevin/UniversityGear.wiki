@@ -1,0 +1,3 @@
+This week we met to discuss the implementation of the first API that we will use which is the Search api. This will allow us to retrieve items from eBay's catalog. We had trouble setting up the API, so we had to reach out to our client for support on how to implement it.
+
+This week i was able to start development on the list view Activity that will be used to display the results. I was able to implement a generic list view using RecyclerView. Right now it now it displays items from an online service, and the items displayed include a thumbnail, a title, and an item price.
