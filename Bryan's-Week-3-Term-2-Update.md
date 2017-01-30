@@ -1,0 +1,1 @@
+I finished working on the Search class. It is now working and will return the item feed after correcting the search keywords. The next step I'm going to make is probably refining some functions as well as helping my team members integrate my class to theirs
