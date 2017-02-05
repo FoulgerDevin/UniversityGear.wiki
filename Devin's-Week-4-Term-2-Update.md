@@ -1,0 +1,3 @@
+This week has been relatively productive. We have been connecting the pieces this week. We can now search for items and view them in a list format. It shows specific information, like the the image thumbnail, title, and price of the item. 
+
+For next week, we are planning on implementing a method that will now automatically return a new OAuth key so that we don't have to manually get one. We will also be working on adding the single item view and search filters. 
