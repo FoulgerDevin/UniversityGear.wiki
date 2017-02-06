@@ -1,0 +1,2 @@
+This week, I tried implementing the oAuth token, the problem seems to be that the authentication is not quite right because I keep getting an error without an error message. 
+I have added more filters and mostly fixed some stuff regarding search error. 
