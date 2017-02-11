@@ -1,0 +1,3 @@
+This week, I finished up the single item view page (for alpha anyways). There are still a couple of minor things left to do, like build a web view (for item descriptions, as they all have web parts basically). I also have an idea on how to make the page a little more dynamic using maps or an array of strings.
+
+Next week and this weekend, I will be finishing that stuff up. I will also then be starting the purchase class activity, and that should just about finalize everything I will have to do this term. However, that being said, I think the purchase class will take a large amount of time to accomplish, as I believe there will be lots of moving pieces. 
