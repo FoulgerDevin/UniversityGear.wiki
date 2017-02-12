@@ -1,0 +1,1 @@
+This week was not the most productive for myself, as I had a couple of midterms for other courses. Having said that, we were able to implement many important requirements for our project. This included having the Item view implemented so that individuals can review additional details regarding a specific item, as well as minor UI updates and improvements. 
