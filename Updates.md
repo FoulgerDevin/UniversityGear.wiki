@@ -24,7 +24,7 @@
 
 [Week 4](https://github.com/FoulgerDevin/UniversityGear/wiki/Week-4-Updates-Term-2)
 
-[Week 5]()
+[Week 5](https://github.com/FoulgerDevin/UniversityGear/wiki/Week-5-Term-2-Updates)
 
 [Week 6]()
 
