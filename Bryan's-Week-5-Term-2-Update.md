@@ -1,0 +1,3 @@
+This week, I added several toggle buttons for filter use. I added this as a separate activity than the search although I believe I could refactor the previous activity and the current one into a new class. I added an oAuthtoken method that retrieves a token, which for now happen every time search happens. 
+The filters that has been implemented are price range, item types, item condition and school names. For now, this search activity is done in terms of functionality, although we could add more item types and school names. 
+For next week, I'll be helping in making the Buy Activity 
