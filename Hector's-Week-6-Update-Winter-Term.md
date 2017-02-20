@@ -1,0 +1,1 @@
+This week we mostly worked on the midterm progress report and presentation. There was not much going on regarding actual project development.
