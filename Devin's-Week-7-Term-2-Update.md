@@ -1,0 +1,3 @@
+This week has been a rather slow one. I have started development on the purchase class and have also mapped out how my activities will need to flow. I also have learned how to use the Order API for guest checkout. There are a couple of things that need to be displayed, so I think that using fragments would be best for this situation. 
+
+By the end of next week, I should have the purchase class working in some fashion.
