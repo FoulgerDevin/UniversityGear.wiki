@@ -1,0 +1,1 @@
+I fixed several bugs this week as well as adding shared preferences to the search activity, although this is not used yet by other activity.
