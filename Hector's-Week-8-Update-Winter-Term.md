@@ -1,0 +1,1 @@
+This week i was mainly doing performance testing of the application to identify potential trouble spots. I'm also working on UI refinements, in particular to the home page. I would like to get the home page to only contain a single "Next" button instead of two. 
