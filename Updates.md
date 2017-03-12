@@ -32,6 +32,6 @@
 
 [Week 8](https://github.com/FoulgerDevin/UniversityGear/wiki/Week-8-Term-2-Updates)
 
-[Week 9]()
+[Week 9](https://github.com/FoulgerDevin/UniversityGear/wiki/Week-9-Term-2-Updates)
 
 [Week 10]()
