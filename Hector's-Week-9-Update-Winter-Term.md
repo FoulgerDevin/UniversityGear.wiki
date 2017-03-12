@@ -1,0 +1,3 @@
+This week I've been working on updating the search results so that more results are loaded when the user scrolls to the end of the results. I've been able to place the API call into it's own method that can be used. However, i'm running into difficulties where the app crashes after we call the API more than once. 
+
+I'm working with other team members to try to find a resolution to this problem. My hope is to have this complete by early week 10.
