@@ -1,1 +1,1 @@
-[Hector's Update] ()
+[Hector's Update] (https://github.com/FoulgerDevin/UniversityGear/wiki/Hector's-Week-9-Update-Winter-Term)
