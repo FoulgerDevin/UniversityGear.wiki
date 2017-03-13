@@ -1,0 +1,3 @@
+This week I have completely finished the UI for the purchase class. It even notifies the user when they haven't entered in all the required information. I also added a nifty little button that they can check if the shipping information is the same as the billing. However, I keep getting an internal server error from using eBay's API, so I have been waiting back for a response from them. That is why the purchase class isn't finished. 
+
+Once I hear back from eBay, I should be able to finish up within a day. 
