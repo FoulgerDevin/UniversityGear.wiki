@@ -1,0 +1,3 @@
+I have figured out a critical bug that caused filters to not get passed in properly. I did fixed this but instead it broke the search API calls and I get unexpected end of stream exception instead. I do not encounter this error when trying the exact same call on the API explorer. I emailed the Ebay folks about this and I will finish this as soon as possible, which really shouldn't take much time.
+
+I also helped in the scroll activity because Hector has some problem with the Asynctask
