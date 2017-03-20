@@ -1,0 +1,1 @@
+This week we were able to complete the feature that loads more items when the user reaches the end of the current search results. We still need to cleanup our code and do some refinements. We will also need to do testing to ensure the feature works as intended in different scenarios.
