@@ -1,5 +1,5 @@
 [Hector's Update](https://github.com/FoulgerDevin/UniversityGear/wiki/Hector's-Week-10-Update-Winter-Term)
 
-[Devin's Update]()
+[Devin's Update](https://github.com/FoulgerDevin/UniversityGear/wiki/Devin's-Week-10-Updates-Term-2)
 
 [Bryan's Update]()
