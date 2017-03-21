@@ -1,0 +1,3 @@
+This week I am still working on the purchase activity. However, we are getting a 403 error, which is weird. It seems to be the fact that we aren't using the correct OAuth token, even though it works with eBay's other API calls. All the ground work is completely finished so as soon as we figure out why we are receiving a 403 error, we should be able to purchase. 
+
+My plan is to finish the purchase class by the end of the week. I have already reached out to eBay as to why the problem is occurring, so they should be able to help us.
