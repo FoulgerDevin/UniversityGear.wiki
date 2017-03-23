@@ -1,0 +1,1 @@
+I have fixed the bugs. The filters that have been passed in isn't URL compliant. Apparently some symbols is not supposed to be passed in without modification. This is fixed using the ASCII value instead of the actual character. 
