@@ -1,0 +1,3 @@
+Over the course of spring break, I continued working on our project. I was able to accomplish a lot by figuring out what our problem was. Because of that, I was able to complete the purchase class. Soon it will be merged into master.
+
+From there, the group will focus on testing, bug fixing, and general UI improvements. We will also begin finalizing our poster and will contact our client about what they believe should be on the poster.
