@@ -1,0 +1,3 @@
+This week, I have made minor bug fixes to the application. Master has been completely updated with the finished product. I have also started testing my classes. This should help me eliminate any bugs that I find. Not only that, but I will also find any inputs that are incorrect and return errors. 
+
+In the coming weeks, I will finish up testing. I will also refactor some of my classes. Last, I will be updating the UI to be a little more compact, which should make it look nicer. 
