@@ -39,7 +39,7 @@
 ### Capstone 3
 [Week 1](https://github.com/FoulgerDevin/UniversityGear/wiki/Week-1-Updates-Term-3)
 
-[Week 2]()
+[Week 2](https://github.com/FoulgerDevin/UniversityGear/wiki/Week-2-Updates-Term-3)
 
 [Week 3]()
 
