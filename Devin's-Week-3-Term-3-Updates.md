@@ -1,0 +1,3 @@
+This week I have been continuing on testing. However, I have found two big bugs that need to be fixed before expo. The first one that needs to be fixed is the description that is given for an item. EBay allows for the sellers to customize their descriptions with a store page, which has custom CSS. The second bug is that some of the other item description tags stack on top of each other in the single item view.
+
+My plan is to fix these both before expo. In order to fix the CSS in the description, I will make a webview for the description. In order to fix the description for the single item view, I will make it generate sections dynamically.
