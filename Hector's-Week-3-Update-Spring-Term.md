@@ -1,0 +1,3 @@
+I've continued with User testing, focusing on improving the overall user experience. During this testing i was able to identify a bug that will need to be addressed. This bug is due to the application not being able to handle bad search input, or not properly handling when there are simply no results. 
+
+I was also able to make minor UI changes to the app, as well as adjusting how images fit into their assigned area within the list view. Before the images were being cropped, but now they are fitted into the space provided.
