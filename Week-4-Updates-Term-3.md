@@ -2,4 +2,4 @@
 
 [Hector's Update]()
 
-[Bryan's Update]()
+[Bryan's Update](https://github.com/FoulgerDevin/UniversityGear/wiki/Bryan's-Week-4-Term-3-Update)
