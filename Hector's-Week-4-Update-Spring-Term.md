@@ -1,0 +1,1 @@
+This week we continued making last minute fixes and improvements to the application. We started testing it with production to ensure proper functionality with real data.
