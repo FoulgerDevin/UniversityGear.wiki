@@ -1,0 +1,5 @@
+A lot of progress has been made. Small UI changes have been made and a big bug has finally been fixed. First, the most exciting thing that happened this week is that I figured out why the purchase in app with the generated OAuth key wasn't working. Now we can officially complete the purchase within our application. The other smaller changes are nice. I added a webview that allows the user to view an items description (some items had custom pages with CSS). So that will display correctly now. I also changed the image on the single item view so that it is weirdly stretched anymore. I also changed the purchase completion page to display the order number and to look a bit nicer. Last, I changed the purchase form to look better by condensing some of the textviews into the same line. 
+
+Next week, I will be creating our APK for release. I will also be finishing the Wired product review as well as start the midterm report. 
+
+No problems as of now.
