@@ -1,0 +1,3 @@
+This week has been focused on preparing for expo. Because of that, we have been making sure that the application will work on the device we will use to demo our project. If the phone doesn't have service do to the high volume of people at expo, we will have a video demo ready to be shown off on a laptop. We have also been working on the midterm report that is due on Monday. 
+
+Next week, we will have our video demo done for expo. We will also continue with bug fixing for our application.
