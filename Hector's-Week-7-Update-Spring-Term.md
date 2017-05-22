@@ -1,0 +1,5 @@
+This project has thought me a lot. My biggest skill that I've learned throughout the course is definitely mobile development, specifically in Android. There are many ways of accomplishing the same task in Android, with each one having it's time and place when to use them. It's important to know when to use something and when not to. This is not only for the sake of having good code, but to ensure that the application is functional for the user.
+
+If I were the client, I would definitely find some points to be critiqued. The first one would be the User Interface. The application is very bare bones when it comes to the UI. Another point of critique is on how different functionality was implemented. Although the requirements were met, I'm sure that more efficient and maintainable methods could have been implemented.
+
+I believe if the project were to be continued, the UI could be improved upon, as well as code could be refactored.
