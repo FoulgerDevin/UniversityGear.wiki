@@ -1,0 +1,1 @@
+The focus this week has been preparing for the Engineering Expo. This has mostly consisted of ensuring that the application will run on the devices that we will be using at expo. We've also been ensuring that all features are fully functional on said devices so that we can demonstrate's the applications full capabilities.
