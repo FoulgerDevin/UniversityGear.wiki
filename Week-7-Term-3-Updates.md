@@ -2,4 +2,4 @@
 
 [Hector's Update](https://github.com/FoulgerDevin/UniversityGear/wiki/Hector's-Week-7-Update-Spring-Term)
 
-[Bryan's Update]()
+[Bryan's Update](https://github.com/FoulgerDevin/UniversityGear/wiki/Bryan's-Week-7-Term-3-Update)
