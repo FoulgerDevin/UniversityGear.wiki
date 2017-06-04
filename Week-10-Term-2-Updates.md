@@ -2,4 +2,4 @@
 
 [Devin's Update](https://github.com/FoulgerDevin/UniversityGear/wiki/Devin's-Week-10-Updates-Term-2)
 
-[Bryan's Update]()
+[Bryan's Update](https://github.com/FoulgerDevin/UniversityGear/wiki/Bryan's-Week-10-Term-2-Update)
